@@ -1,6 +1,6 @@
 # averagecolor
 
-This module's task is to find the average RGB value inside an image.
+This function's task is to find the average RGB value inside an image.
 
 ## main(img)
 
