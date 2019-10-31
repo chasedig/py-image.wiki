@@ -1,7 +1,10 @@
 # averagecolor
+
 This module's task is to find the average RGB value inside an image.
 
 ## main(img)
+
 The image parameter is a string that references the path to an image.
+
 **If you don't specify an image file, the function may error!**
 
