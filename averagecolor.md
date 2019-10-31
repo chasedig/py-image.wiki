@@ -2,7 +2,7 @@
 
 This function's task is to find the average RGB value inside an image.
 
-## main(img)
+## averagecolor(img)
 
 The "img" parameter is a string that references the path to an image.
 
