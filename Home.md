@@ -8,6 +8,7 @@ To use the modules included in py-image, download the module files and copy them
 Click a module you would like to learn about:
 
 [averagecolor](averagecolor)
+
 [rgbstatic](rgbstatic)
 
 
