@@ -9,7 +9,7 @@ To use the functions included in py-image, download the module files and copy th
 
 When you want to call a module function, simply type:
 
-`pyimage._FUNCTION_(_PARAM1_,_PARAM2_,_PARAM3_,_etc)`
+`pyimage.FUNCTION(PARAM1,PARAM2,PARAM3,_etc)`
 
 ## Functions
 
