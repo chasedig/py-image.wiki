@@ -19,4 +19,7 @@ Click a function you would like to learn about:
 
 [rgbstatic](rgbstatic)
 
+[center](center)
+
+
 
